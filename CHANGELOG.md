@@ -1,5 +1,9 @@
 # WorkshopMotors -- historial de versiones
 
+## 2.10.1 -- 2026-11-28
+
+- fix: buttons, chips and tabs no longer show a framed shadow around them (the invisible touch area was drawing Vuetify's raise shadow)
+
 ## 2.10.0 -- 2026-11-23
 
 - Redesign on the family scale (FAMILIA-REDISENO tanda 4): compact page bar (the family no longer draws the lead line); every redesigned section card opens with the family head (icon in the section colour, title, how fresh the data are).

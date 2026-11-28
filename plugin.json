@@ -2,7 +2,7 @@
   "id": "WorkshopMotors",
   "name": "Motors",
   "author": "jhonf441",
-  "version": "2.10.0",
+  "version": "2.10.1",
   "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/jhonf441/WorkshopMotors",
   "tags": [
@@ -32,9 +32,9 @@
     "permissions.json"
   ],
   "dwcFiles": [
-    "css/WorkshopMotors.57ccd026.css",
-    "css/WorkshopMotors.57ccd026.css.gz",
-    "js/WorkshopMotors.71b84a7d.js",
-    "js/WorkshopMotors.71b84a7d.js.gz"
+    "css/WorkshopMotors.208d8418.css",
+    "css/WorkshopMotors.208d8418.css.gz",
+    "js/WorkshopMotors.78a8dc23.js",
+    "js/WorkshopMotors.78a8dc23.js.gz"
   ]
 }
